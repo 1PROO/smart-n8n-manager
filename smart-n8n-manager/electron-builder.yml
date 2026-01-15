@@ -1,0 +1,30 @@
+appId: com.smart-n8n-manager.app
+productName: Smart n8n Manager
+directories:
+  buildResources: public
+files:
+  - dist/**/*
+  - node_modules/**/*
+win:
+  target:
+    - nsis
+    - msi
+    - portable
+  certificateFile: null
+  certificatePassword: null
+nsis:
+  oneClick: false
+  allowToChangeInstallationDirectory: true
+  createDesktopShortcut: true
+  createStartMenuShortcut: true
+mac:
+  target:
+    - dmg
+    - zip
+  category: public.app-category.productivity
+  identity: null
+linux:
+  target:
+    - AppImage
+    - deb
+  category: Utility
